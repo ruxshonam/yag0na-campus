@@ -1,0 +1,6 @@
+{
+  "name": "CAMPUS AI ACADEMY — 5 Ta Shaxsiy AI Ustoz",
+  "description": "Campus AI Academy: Robototexnika, Sun'iy Intellekt, Grafik Dizayn, Python va Kompyuter Savodxonligi bo'yicha 5 ta professional interaktiv AI ustoz.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
